@@ -1,26 +1,8 @@
 .sideNavOffset {
-  background-color: @control-bg;
-
-  .Button {
-    --control-bg: @body-bg;
-
-    &--primary {
-      --control-bg: @primary-color;
-    }
-  }
-  .Button--dashed {
-    .Button--dashed();
-  }
-
-}
-
-.Button {
   background-color: var(--control-bg);
-  color: var(--control-color);
 
-  &--primary {
-    --control-color: @control-bg;
-    --control-bg: @primary-color;
+  .Button:not(.Button--primary):not(.Button--danger):not(.Button--link):not(.Button--text):not(.Button--dashed) {
+    .Button--color-auto('button-inverted');
   }
 }
 

@@ -3,12 +3,29 @@
   background-color: transparent;
 
   > ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
     > li {
-      padding: 8px;
-      background-color: @body-bg;
-      border-radius: @border-radius;
-      .asirem-border-radius(~'.ThemeBase-StatusWidget-icon');
-      width: 25%;
+      flex: 1 1 calc(~"25% - 8px");
+      display: flex;
+      align-items: center;
+      padding: 12px;
+      background-color: var(--body-bg);
+      border-radius: var(--border-radius);
+      margin: 0;
+      max-width: unset !important;
+      .asirem-border-radius(~'> i');
+
+      > i {
+        .asirem-icon-block(45px);
+        font-size: 20px;
+        margin-inline-end: 12px;
+        margin-top: 0;
+        opacity: 1;
+        flex-shrink: 0;
+      }
     }
   }
 
@@ -17,31 +34,19 @@
       flex-wrap: wrap;
 
       > li {
-        width: calc(~"100% / 2 - 8px");
-        flex-grow: 0;
-        margin-bottom: 8px;
+        flex: 0 0 calc(~"50% - 4px");
+        max-width: calc(~"50% - 4px") !important;
       }
     }
   }
 
-  &-icon {
-    .asirem-icon-block(45px);
-    font-size: 20px;
+  .StatusWidgetItem-label {
+    font-weight: 500;
+    opacity: 0.7;
+    font-size: 12px;
   }
 
-  &-value {
+  .StatusWidgetItem-value {
     font-weight: 600;
-  }
-
-  &-control {
-    --size: 35px;
-    font-size: 18px;
-    width: var(--size);
-    height: var(--size);
-
-    &.Button {
-      --control-color: @alert-info-bg;
-      --control-bg: @alert-info-color;
-    }
   }
 }

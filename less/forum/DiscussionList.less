@@ -8,13 +8,13 @@
   }
 
   &Item {
-    background: @control-bg;
+    background: var(--control-bg);
     margin: 0 0 4px;
     padding: 0;
-    border-radius: @border-radius;
+    border-radius: var(--border-radius);
 
     &-controls .Dropdown-toggle {
-      border-radius: @border-radius;
+      border-radius: var(--border-radius);
     }
 
     &-info {
@@ -22,7 +22,7 @@
     }
 
     &--unapproved {
-      background-color: @unapproved-discussion-bg;
+      background-color: var(--asirem-unapproved-discussion-bg);
 
       .DiscussionListItem-content {
         opacity: 1;
@@ -49,7 +49,7 @@
       height: var(--size);
       width: var(--size);
       line-height: var(--size);
-      background: @primary-color;
+      background: var(--primary-color);
       color: #fff;
       border-radius: 100%;
       font-size: 10px;
@@ -73,7 +73,7 @@
 }
 
 .TagsLabel .TagLabel:not(.overspecifying__) {
-  border-radius: @border-radius;
+  border-radius: var(--border-radius);
   margin-right: 5px;
   font-size: 11px;
 }
@@ -97,7 +97,7 @@
     }
 
     &-title {
-      color: @text-color !important;
+      color: var(--text-color) !important;
     }
 
     &-main {
@@ -119,28 +119,27 @@
     &-author {
       float: none;
       margin: 0;
+      margin-inline-end: 15px;
       display: block;
+      position: relative;
 
-      &-container {
-        margin-right: 15px;
-        position: relative;
-
-        > .tooltip {
-          width: max-content;
-        }
+      > .tooltip {
+        width: max-content;
       }
 
       .Avatar {
-        .asirem-icon-block(50px, @body-bg);
+        .asirem-icon-block(50px, var(--body-bg));
       }
     }
 
     &-content {
       display: flex;
       padding: 12px;
+      gap: 0;
     }
 
     &-stats {
+      width: auto;
       margin-left: 10px;
       margin-right: 15px;
     }
@@ -149,7 +148,8 @@
       margin: 0;
       padding: 0;
       float: none;
-      display: block;
+      display: flex;
+      align-items: center;
 
       &::before {
         margin: 0 5px 0 0;
@@ -167,7 +167,6 @@
     }
   }
 }
-
 
 @media @tablet-up {
   .DiscussionListItem {

@@ -6,6 +6,12 @@
   padding-top: 0;
 }
 
+@media @tablet {
+  .sideNav::after {
+    display: none;
+  }
+}
+
 @media @desktop-up {
   .sideNav {
     .Dropdown--select .Dropdown-menu {
@@ -25,6 +31,9 @@
 
           .Button-icon {
             .asirem-icon-block(var(--icon-size));
+            // Override core Dropdown.less `.Button-icon { width: 16px !important; }`
+            width: var(--size) !important;
+            height: var(--size) !important;
             float: none;
             margin: 0;
             border-radius: 100%;
@@ -39,21 +48,21 @@
 
         &.active {
           > a {
-            background-color: @primary-bg;
+            background-color: var(--asirem-primary-bg);
 
             .Button-icon {
-              background-color: @body-bg;
+              background-color: var(--body-bg);
             }
           }
         }
 
         &:hover {
           > a {
-            background-color: @control-bg;
-            color: @text-color;
+            background-color: var(--control-bg);
+            color: var(--text-color);
 
             .Button-icon {
-              background-color: @body-bg;
+              background-color: var(--body-bg);
             }
           }
         }

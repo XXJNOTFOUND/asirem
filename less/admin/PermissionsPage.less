@@ -16,6 +16,11 @@
   }
 }
 
+.GroupBar {
+  background: transparent;
+  padding: 0;
+}
+
 .Group {
   padding: 15px 15px 10px;
   width: unset;
@@ -32,6 +37,8 @@
 
   &--add {
     margin: 0;
+    border: 1px dashed;
+    background: transparent;
   }
 
   &--add &-icon {
@@ -55,7 +62,7 @@
 }
 
 .PermissionGrid td, .PermissionGrid th {
-  background: @body-bg;
+  background: var(--body-bg);
   padding: 10px 15px;
 }
 
@@ -66,7 +73,7 @@
 
   &-section {
     td, th {
-      background: @control-bg-light;
+      background: var(--control-bg-light);
     }
   }
 
@@ -95,43 +102,44 @@
   }
 
   thead {
-    td:first-child {
-      border-top-left-radius: 14px;
+    th:first-child {
+      border-top-left-radius: var(--border-radius);
     }
     th:last-child {
-      border-top-right-radius: 14px;
+      border-top-right-radius: var(--border-radius);
     }
   }
+
   tbody:last-child {
     tr:last-child {
       th:first-child {
-        border-bottom-left-radius: 14px;
+        border-bottom-left-radius: var(--border-radius);
       }
       td:last-child {
-        border-bottom-right-radius: 14px;
+        border-bottom-right-radius: var(--border-radius);
       }
     }
   }
 
-  thead td:first-child, tbody th {
+  thead th:first-child, tbody th {
     position: sticky;
     left: 0;
     z-index: 2;
-    background-image: linear-gradient(to left, rgba(0,0,0,.1), transparent 3%);
+    background-image: linear-gradient(to left, rgba(0, 0, 0, .1), transparent 3%);
   }
 
   thead th {
     position: sticky;
     top: 0;
     z-index: 1;
-    background-image: linear-gradient(to top, rgba(0,0,0,.07), transparent 13%);
+    background-image: linear-gradient(to top, rgba(0, 0, 0, .07), transparent 13%);
   }
 }
 
 .Asirem-PermissionsPage-scopes {
   display: flex;
   align-items: flex-end;
-  border-radius: 14px;
+  border-radius: var(--border-radius);
   margin-bottom: 15px;
 
   &-controls {

@@ -1,50 +1,39 @@
 {
-    "name": "afrux/asirem",
-    "description": "The weird Flarum theme made with potatoes as fuel, by Afrux.",
+    "name": "ixiangpro/asirem",
+    "description": "Asirem theme for Flarum 2.0, maintained by iXiangPro.",
     "keywords": [
-        "flarum"
+        "flarum",
+        "theme"
     ],
     "type": "flarum-extension",
     "license": "MIT",
-    "funding": [
-        {
-            "type": "other",
-            "url": "https://www.buymeacoffee.com/sycho"
-        }
-    ],
     "require": {
-        "flarum/core": "^1.8.0",
-        "afrux/flarum-theme-base": "^0.1.0"
-    },
-    "require-dev": {
-        "sycho/flarum-uikit": "0.1.x-dev",
-        "afrux/flarum-theme-base": "0.1.x-dev"
+        "flarum/core": "^2.0"
     },
     "authors": [
         {
+            "name": "iXiangPro",
+            "role": "Maintainer"
+        },
+        {
             "name": "Sami Mazouz",
             "email": "ilyasmazouz@gmail.com",
-            "role": "Developer"
+            "role": "Original Author"
         }
     ],
-    "support": {
-        "issues": "https://github.com/afrux/asirem/issues",
-        "source": "https://github.com/afrux/asirem",
-        "forum": "https://discuss.flarum.org/d/27939"
-    },
     "autoload": {
         "psr-4": {
-            "Afrux\\Asirem\\": "src/"
+            "IXiangPro\\Asirem\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Afrux\\Asirem\\Tests\\": "tests/"
+            "IXiangPro\\Asirem\\Tests\\": "tests/"
         }
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "0.1.x-dev"
+            "dev-master": "2.0.x-dev"
         },
         "flarum-extension": {
             "title": "Asirem",

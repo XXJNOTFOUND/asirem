@@ -1,14 +1,17 @@
-.asirem-icon-block(@size: 30px, @bg: @control-bg, @br: @border-radius) {
+.asirem-icon-block(@size: 30px, @bg: var(--control-bg), @br: var(--border-radius)) {
   --size: @size;
   width: var(--size);
   height: var(--size);
+  min-width: var(--size);
+  min-height: var(--size);
+  flex: 0 0 var(--size);
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: @br;
-  box-shadow: @asirem-box-shadow;
+  box-shadow: var(--asirem-box-shadow);
 
-  & when (isstring(@bg)) {
+  & when not (@bg = false) {
     background-color: @bg;
   }
 }
