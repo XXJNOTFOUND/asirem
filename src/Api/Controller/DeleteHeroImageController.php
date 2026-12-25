@@ -1,8 +1,8 @@
 <?php
 
 /*
- * This file is part of ixiangpro/asirem.
- * Based on afrux/asirem (c) 2021 Sami Ilyes Mazouz.
+ * Copyright (c) 2021 Sami Ilyes Mazouz.
+ * Adapted for Flarum 2.0 as ixiangpro/asirem.
  *
  * For the full copyright and license information, please view the
  * LICENSE.md
